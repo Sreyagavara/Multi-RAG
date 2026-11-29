@@ -1,0 +1,34 @@
+
+
+# The only infrastructure this project needs: one Postgres with pgvector.
+#
+#   docker compose up -d        start it
+#   docker compose ps           check it is healthy
+#   docker compose down         stop it, data stays
+#   docker compose down -v      stop it and delete the data
+#
+# One database holds everything: the documents, their chunks, the vectors, the
+# access rules and the full text index. One connection string, one backup.
+
+services:
+  db:
+    image: pgvector/pgvector:pg17
+    container_name: multi-rag-postgres
+    environment:
+      POSTGRES_USER: rag
+      POSTGRES_PASSWORD: ragsecret
+      POSTGRES_DB: multiragdb
+    ports:
+      # Published on 5434 so it can run next to the first RAG project, which
+      # uses 5433, and next to any local Postgres on 5432.
+      - "5434:5432"
+    volumes:
+      - multi_rag_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U rag -d multiragdb"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  multi_rag_pgdata:

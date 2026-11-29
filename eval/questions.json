@@ -1,0 +1,19 @@
+[
+  {"question": "How long does a refund take?", "username": "guest", "department": "support", "answerable": true, "contains": "5 to 7"},
+  {"question": "Does the warranty cover liquid damage?", "username": "guest", "department": "support", "answerable": true, "contains": "liquid"},
+  {"question": "When is delivery free?", "username": "guest", "department": "support", "answerable": true, "contains": "999"},
+  {"question": "How many paid leaves do employees get each year?", "username": "alice", "department": "hr", "answerable": true, "contains": "24"},
+  {"question": "How many unused paid leave days carry forward?", "username": "alice", "department": "hr", "answerable": true, "contains": "10"},
+  {"question": "What does ERR-4010 mean?", "username": "alice", "department": "engineering", "answerable": true, "contains": "timed out"},
+  {"question": "How soon must we open a bridge call for a Sev1?", "username": "alice", "department": "engineering", "answerable": true, "contains": "10 minutes"},
+  {"question": "How long is production database access granted for?", "username": "alice", "department": "engineering", "answerable": true, "contains": "8 hours"},
+  {"question": "How quickly must a suspected data leak be reported?", "username": "alice", "department": "engineering", "answerable": true, "contains": "1 hour"},
+  {"question": "What is the current meal reimbursement limit?", "username": "carol", "department": "finance", "answerable": true, "contains": "4000"},
+  {"question": "What was the previous meal reimbursement limit?", "username": "carol", "department": "finance", "answerable": true, "contains": "3000"},
+  {"question": "Up to what amount can a team lead approve as a goodwill discount?", "username": "carol", "department": "finance", "answerable": true, "contains": "5000"},
+  {"question": "By when must travel claims be submitted?", "username": "carol", "department": "finance", "answerable": true, "contains": "45 days"},
+  {"question": "What does our compensation adjustment policy say?", "username": "bob", "department": "hr", "answerable": true, "contains": "8 percent"},
+  {"question": "What does our compensation adjustment policy say?", "username": "alice", "department": "hr", "answerable": false, "contains": ""},
+  {"question": "How quickly must a suspected data leak be reported?", "username": "bob", "department": "engineering", "answerable": false, "contains": ""},
+  {"question": "What is our policy on cryptocurrency payments?", "username": "bob", "department": null, "answerable": false, "contains": ""}
+]

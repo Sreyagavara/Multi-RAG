@@ -1,0 +1,28 @@
+[project]
+name = "multi-rag-project"
+version = "0.1.0"
+description = "Secure multi-department RAG assistant with a department router"
+readme = "README.md"
+authors = [
+    { name = "varshita", email = "sreyagavara@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.143.1",
+    "langchain-openai>=1.7.2",
+    "langchain-text-splitters>=1.1.3",
+    "pgvector>=0.5.1",
+    "psycopg-pool>=3.3.3",
+    "psycopg[binary]>=3.3.6",
+    "python-dotenv>=1.2.4",
+    "python-multipart>=0.0.32",
+    "requests>=2.34.2",
+    "uvicorn[standard]>=0.54.0",
+]
+
+[project.scripts]
+multi-rag-project = "multi_rag_project:main"
+
+[build-system]
+requires = ["uv_build>=0.12.7,<0.13.0"]
+build-backend = "uv_build"

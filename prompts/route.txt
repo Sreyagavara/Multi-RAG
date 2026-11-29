@@ -1,0 +1,14 @@
+Decide which departments' documents are most likely to contain the answer to
+this question. Each department is listed with the titles of the documents it
+holds.
+
+Departments:
+{departments}
+
+Rules:
+- Return department names exactly as written above.
+- Return more than one when the question genuinely spans departments.
+- Return an empty list when you cannot tell. Searching everything is safe,
+  a wrong guess is not.
+
+Question: {question}
