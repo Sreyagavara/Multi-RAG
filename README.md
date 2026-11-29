@@ -68,12 +68,12 @@ The assistant answers questions strictly from documents the active user is autho
 ### 1. Engineering View (`Alice, engineering`)
 When logged in as **Alice** (Engineering), the document table dynamically filters to show `public` documents, company-wide `internal` documents, and `restricted` documents belonging strictly to `engineering` (such as `Information security policy`), while completely hiding HR and Finance restricted policies[cite: 1, 3].
 
-![Engineering View - Alice](Screenshot%202026-11-23%20153631.png)
+![Engineering View - Alice](Screenshot 202026-11-23 20153631.png)
 
 ### 2. HR View & Grounded Q&A (`Bob, HR`)
 When switching to **Bob** (HR), the `Information security policy` (restricted to Engineering) disappears and `Compensation adjustment policy` (restricted to HR) becomes visible[cite: 1, 2]. Asking *"how many leaves are given for each employee"* routes specifically to `hr`, retrieves the active leave policy, verifies the supporting quote, and exposes the full execution trace under **what it did**[cite: 1, 2].
 
-![HR View and Grounded Answer - Bob](Screenshot%202026-11-23%20153951.png)
+![HR View and Grounded Answer - Bob](Screenshot 202026-11-23 20153951.png)
 
 ---
 
